@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>absinthe org. Salad &amp; Grill — KITTE大阪 B1F</title>
+<meta name="description" content="KITTE大阪 B1Fの地中海オールデイダイニング。サラダ、タパス、グリル、そして約10種のアブサン。ヴィーガンから肉好きまで。JR大阪駅直結。">
+<meta name="theme-color" content="#1F2D42">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%231F2D42'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23fff' stroke-width='1.5'/><text x='16' y='21' text-anchor='middle' font-family='Helvetica' font-size='13' fill='%23fff'>a</text></svg>">
+
+<style>
+:root{
+  /* couleurs prises sur les photos du shop : enseigne marine, murs anthracite, bois, lampes ambrees, assiettes cobalt */
+  --navy:#1F2D42;
+  --navy-2:#31435E;
+  --char:#15110E;
+  --char-2:#201913;
+  --line-d:#3A2F26;
+  --concrete:#E7E6E2;
+  --concrete-2:#D6D4CE;
+  --white:#FFFFFF;
+  --ink:#1A1D24;
+  --soft:#5A5E66;
+  --faint:#8B8E95;
+  --line:#CFCCC4;
+  --amber:#D0914B;
+  --amber-lt:#EEB55C;
+  --wood:#8D5727;
+  --cobalt:#2B4C8C;
+  --max:1240px;
+  --sans:Jost,'Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--concrete);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--amber);color:var(--char)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+@media(max-width:760px){.wrap{padding:0 20px}}
+
+/* ---------- logo (d'apres l'enseigne : embleme rond + minuscules) ---------- */
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{font-weight:400;font-size:22px;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-size:9px;letter-spacing:.34em;color:rgba(255,255,255,.6);margin-top:5px;font-weight:500}
+
+/* ---------- barre haute ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(31,45,66,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:rgba(255,255,255,.08)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.75);transition:color .2s}
+.nav a:hover{color:#fff}
+.nav a.book{color:var(--char);background:var(--amber);padding:9px 20px;font-weight:600}
+.nav a.book:hover{background:var(--amber-lt)}
+@media(max-width:900px){.nav a:not(.book){display:none}}
+
+/* ---------- ouverture ---------- */
+.hero{position:relative;color:#fff;min-height:clamp(620px,100vh,940px);display:flex;align-items:flex-end;overflow:hidden;background:var(--char)}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:slow 18s ease-out both}
+@keyframes slow{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+.hero-img::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(21,17,14,.55) 0%,rgba(21,17,14,.15) 35%,rgba(21,17,14,.75) 72%,rgba(21,17,14,.96) 100%)}
+.hero-in{position:relative;padding-bottom:60px;width:100%}
+.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber-lt);font-weight:500;margin-bottom:22px}
+.hero h1{font-weight:300;font-size:clamp(46px,8vw,112px);line-height:.98;letter-spacing:-.02em}
+.hero h1 b{font-weight:500;color:var(--amber-lt)}
+.hero-jp{margin-top:24px;font-size:clamp(15px,1.6vw,18px);color:rgba(255,255,255,.85);max-width:34em;line-height:1.9}
+.hero-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;border:1px solid rgba(255,255,255,.5);color:#fff;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:#fff;color:var(--char);border-color:#fff}
+.btn.amber{background:var(--amber);border-color:var(--amber);color:var(--char)}
+.btn.amber:hover{background:var(--amber-lt);border-color:var(--amber-lt)}
+.facts{border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px}
+.facts div{padding:18px 22px;border-left:1px solid rgba(255,255,255,.18)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:500}
+.facts span{font-size:14.5px;color:#fff}
+@media(max-width:860px){
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){border-left:0;padding-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}
+}
+
+/* ---------- blocs ---------- */
+.band{padding:110px 0}
+.band.navy{background:var(--navy);color:#fff}
+.band.char{background:var(--char);color:#fff}
+.band.white{background:var(--white)}
+@media(max-width:760px){.band{padding:72px 0}}
+.label{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--wood);font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.label::before{content:"";width:28px;height:1px;background:currentColor}
+.navy .label,.char .label{color:var(--amber-lt)}
+h2{font-weight:300;font-size:clamp(34px,4.4vw,56px);line-height:1.08;letter-spacing:-.015em}
+h2 b{font-weight:500}
+h2 .jp{display:block;font-size:15px;font-weight:500;letter-spacing:.06em;color:var(--soft);margin-top:14px;line-height:1.6}
+.navy h2 .jp,.char h2 .jp{color:rgba(255,255,255,.62)}
+
+/* concept */
+.concept{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.concept p{color:var(--soft);font-size:16px;line-height:2}
+.concept p+p{margin-top:18px}
+.mosaic{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1/1}
+.mosaic figure{overflow:hidden;background:var(--concrete-2)}
+.mosaic figure:first-child{grid-row:1/3}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.mosaic figure:hover img{transform:scale(1.05)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:90px}
+.pillar{background:var(--white)}
+.pillar figure{aspect-ratio:4/3;overflow:hidden}
+.pillar img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.pillar:hover img{transform:scale(1.05)}
+.pillar div{padding:22px 24px 26px}
+.pillar .n{font-size:12px;letter-spacing:.24em;color:var(--wood);font-weight:600}
+.pillar h3{font-size:20px;font-weight:500;margin:6px 0 6px}
+.pillar p{color:var(--soft);font-size:14.5px;line-height:1.85}
+@media(max-width:880px){
+  .concept{grid-template-columns:1fr;gap:36px}
+  .pillars{grid-template-columns:1fr}
+}
+
+/* ---------- bandeau photo ---------- */
+.strip{display:grid;grid-template-columns:repeat(6,1fr);background:var(--char)}
+.strip figure{aspect-ratio:1/1;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .8s,opacity .3s;opacity:.92}
+.strip figure:hover img{transform:scale(1.06);opacity:1}
+@media(max-width:760px){.strip{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- menu ---------- */
+.menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{
+  font:inherit;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  background:transparent;color:var(--ink);border:1px solid var(--line);padding:9px 18px;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tabs button:hover{border-color:var(--navy)}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel[hidden]{display:none}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:52px}
+.feat figure{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--char)}
+.feat img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.feat figure:hover img{transform:scale(1.05)}
+.feat figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;color:#fff;
+  background:linear-gradient(transparent,rgba(21,17,14,.85));display:flex;justify-content:space-between;gap:10px;align-items:flex-end;font-size:14px;font-weight:500}
+.feat figcaption em{font-style:normal;color:var(--amber-lt);white-space:nowrap}
+@media(max-width:860px){.feat{grid-template-columns:1fr 1fr}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+.cols .group+.group{margin-top:0}
+@media(max-width:860px){.cols .group+.group{margin-top:40px}}
+.group h3{font-size:24px;font-weight:400;padding-bottom:10px;border-bottom:1px solid var(--navy);margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.group h3 small{font-size:12px;color:var(--faint);letter-spacing:.06em;font-weight:400}
+.group h3.gap{margin-top:40px}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:14px 0;border-bottom:1px dotted var(--line)}
+.item b{font-weight:500;font-size:15.5px}
+.item em{font-style:normal;font-weight:600;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--navy)}
+.item span{grid-column:1/-1;font-size:13.5px;color:var(--soft);line-height:1.7}
+.v{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--cobalt);border:1px solid var(--cobalt);padding:0 5px;margin-left:8px;vertical-align:2px;border-radius:2px}
+.note{margin-top:24px;font-size:13px;color:var(--faint)}
+.note a{border-bottom:1px solid}
+
+.course{margin-top:52px;display:grid;grid-template-columns:320px 1fr;background:var(--navy);color:#fff;overflow:hidden}
+.course figure{min-height:220px}
+.course img{width:100%;height:100%;object-fit:cover}
+.course-body{padding:34px 38px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.course .price{font-size:46px;font-weight:300;line-height:1;color:var(--amber-lt)}
+.course .price small{font-size:13px;color:rgba(255,255,255,.6);margin-left:4px}
+.course p{color:rgba(255,255,255,.78);font-size:14.5px}
+.course p b{color:#fff;font-weight:600;display:block;font-size:16px;margin-bottom:2px}
+.course .btn{align-self:flex-start}
+@media(max-width:760px){.course{grid-template-columns:1fr}.course-body{padding:26px 24px}}
+
+/* ---------- absinthe ---------- */
+.ritual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:72px;align-items:start}
+.ritual-intro p{color:rgba(255,255,255,.74);line-height:2;margin-top:22px}
+.ritual-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+.ritual-pics figure{aspect-ratio:1/1;overflow:hidden}
+.ritual-pics figure.wide{grid-column:1/-1;aspect-ratio:3/2}
+.ritual-pics img{width:100%;height:100%;object-fit:cover}
+.steps{list-style:none;counter-reset:s;border-top:1px solid var(--line-d)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line-d)}
+.steps li::before{content:"0" counter(s);font-size:28px;font-weight:300;color:var(--amber);line-height:1}
+.steps b{display:block;font-weight:500;font-size:16px;margin-bottom:3px}
+.steps span{color:rgba(255,255,255,.66);font-size:14.5px}
+.abs-list{margin-top:72px;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line-d);border-left:1px solid var(--line-d)}
+.abs-list div{padding:18px 18px 20px;border-right:1px solid var(--line-d);border-bottom:1px solid var(--line-d);transition:background .2s}
+.abs-list div:hover{background:var(--char-2)}
+.abs-list b{display:block;font-size:14px;font-weight:500;line-height:1.5}
+.abs-list i{font-style:normal;font-size:26px;font-weight:300;color:var(--amber-lt);line-height:1.2}
+.abs-list small{display:block;font-size:12.5px;color:rgba(255,255,255,.5)}
+@media(max-width:980px){.ritual{grid-template-columns:1fr;gap:40px}.abs-list{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- scènes ---------- */
+.scenes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.scene{background:var(--white);overflow:hidden}
+.scene figure{aspect-ratio:4/3;overflow:hidden}
+.scene img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.scene:hover img{transform:scale(1.05)}
+.scene div{padding:20px 22px 24px}
+.scene .t{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--wood);font-weight:600}
+.scene h3{font-size:20px;font-weight:500;line-height:1.3;margin:6px 0 8px}
+.scene p{font-size:14px;color:var(--soft);line-height:1.85}
+@media(max-width:980px){.scenes{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.scenes{grid-template-columns:1fr}}
+
+/* ---------- accès ---------- */
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+.dl{border-top:1px solid var(--navy)}
+.dl div{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.dl dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:500;padding-top:2px}
+.dl dd{font-size:15px;line-height:1.8}
+.dl dd a{border-bottom:1px solid var(--amber)}
+.where{display:grid;grid-template-rows:auto 1fr;gap:12px}
+.where figure{aspect-ratio:16/9;overflow:hidden}
+.where figure img{width:100%;height:100%;object-fit:cover}
+.map{position:relative;min-height:300px;background:var(--concrete-2);overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.5)}
+@media(max-width:880px){.info{grid-template-columns:1fr;gap:36px}.dl div{grid-template-columns:96px 1fr}}
+
+/* ---------- réservation ---------- */
+.book-band{position:relative;color:#fff;padding:110px 0;overflow:hidden;background:var(--navy)}
+.book-band .bg{position:absolute;inset:0}
+.book-band .bg img{width:100%;height:100%;object-fit:cover;opacity:.28}
+.book-band .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,45,66,.96) 30%,rgba(31,45,66,.6))}
+.book-in{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.tel{font-size:clamp(40px,5vw,62px);font-weight:300;line-height:1;display:inline-block;margin-bottom:24px;color:var(--amber-lt)}
+.book-links{display:flex;flex-wrap:wrap;gap:10px}
+.book-links a{border:1px solid rgba(255,255,255,.5);padding:12px 20px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.book-links a:hover{background:#fff;color:var(--navy);border-color:#fff}
+.book-links a.main{background:var(--amber);border-color:var(--amber);color:var(--char)}
+.book-links a.main:hover{background:var(--amber-lt);border-color:var(--amber-lt)}
+.book-note{margin-top:18px;font-size:13.5px;color:rgba(255,255,255,.7)}
+@media(max-width:880px){.book-in{grid-template-columns:1fr;gap:30px}}
+
+/* ---------- pied ---------- */
+footer{background:var(--char);color:#fff;padding:60px 0 34px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid var(--line-d)}
+.foot nav{display:flex;gap:26px;flex-wrap:wrap}
+.foot nav a{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.foot nav a:hover{color:var(--amber-lt)}
+.foot-bot{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:rgba(255,255,255,.42)}
+
+
+/* ---------- burger + menu plein ecran (mobile) ---------- */
+.burger{display:none;width:44px;height:44px;margin-right:-10px;background:none;border:0;cursor:pointer;position:relative;z-index:80}
+.burger span{position:absolute;left:11px;right:11px;height:1.5px;background:#fff;transition:transform .3s,opacity .2s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:21.5px}.burger span:nth-child(3){top:27px}
+.menu-open .burger span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+.sheet{position:fixed;inset:0;z-index:70;background:var(--navy);color:#fff;display:flex;flex-direction:column;
+  padding:96px 24px calc(28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.menu-open .sheet{opacity:1;visibility:visible}
+.menu-open{overflow:hidden}
+/* la barre passe au-dessus du menu pour garder le logo et le bouton fermer */
+.menu-open .top{z-index:75;background:transparent;border-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sheet nav a{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);
+  font-size:30px;font-weight:300;letter-spacing:-.01em;transform:translateY(10px);opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .5s}
+.sheet nav a small{font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.5)}
+.menu-open .sheet nav a{transform:none;opacity:1}
+.menu-open .sheet nav a:nth-child(2){transition-delay:.04s}.menu-open .sheet nav a:nth-child(3){transition-delay:.08s}
+.menu-open .sheet nav a:nth-child(4){transition-delay:.12s}.menu-open .sheet nav a:nth-child(5){transition-delay:.16s}
+.sheet-foot{margin-top:auto;display:grid;gap:10px}
+.sheet-foot p{font-size:13px;color:rgba(255,255,255,.6);line-height:1.7}
+
+/* ---------- barre d'action fixe (mobile) ---------- */
+.dock{display:none}
+
+@media(max-width:760px){
+  body{font-size:15px}
+  .burger{display:block}
+  .nav a.book{display:none}
+  .logo svg{width:30px;height:30px}
+  .logo b{font-size:19px}
+  .top-in{padding-top:10px;padding-bottom:10px}
+
+  .dock{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:65;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(31,45,66,.97);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.1);
+    transform:translateY(110%);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+  .dock.on{transform:none}
+  .menu-open .dock{transform:translateY(110%)}
+  .dock a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;font-size:13px;font-weight:600;letter-spacing:.1em;color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .dock a.main{background:var(--amber);border-color:var(--amber);color:var(--char)}
+  .dock svg{width:16px;height:16px}
+  footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+
+  /* hero */
+  .hero{min-height:100svh}
+  .hero-in{padding-bottom:28px}
+  .eyebrow{font-size:10px;letter-spacing:.22em;margin-bottom:16px}
+  .hero h1{font-size:clamp(44px,13vw,60px)}
+  .hero-jp{font-size:14.5px;margin-top:18px;line-height:1.85}
+  .hero-row{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-row .btn{justify-content:center;padding:15px 10px;font-size:12px}
+  .facts{margin-top:30px}
+  .facts div{padding:12px 14px}
+  .facts b{font-size:9.5px}
+  .facts span{font-size:13.5px}
+
+  .band{padding:64px 0}
+  h2{font-size:clamp(32px,9vw,40px)}
+  h2 .jp{font-size:13.5px;margin-top:10px}
+  .concept p{font-size:15px;line-height:1.95}
+
+  /* carrousels horizontaux */
+  .pillars,.scenes,.feat{
+    display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    margin-left:-20px;margin-right:-20px;padding:0 20px 6px;scroll-padding:0 20px;scrollbar-width:none}
+  .pillars::-webkit-scrollbar,.scenes::-webkit-scrollbar,.feat::-webkit-scrollbar{display:none}
+  .pillars>*,.scenes>*{flex:0 0 80%;scroll-snap-align:start}
+  .feat>*{flex:0 0 62%;scroll-snap-align:start}
+  .pillars{margin-top:56px}
+  .scenes{margin-top:32px}
+  .feat{margin-bottom:32px}
+  .feat figcaption{flex-direction:column;align-items:flex-start;gap:0;padding:40px 14px 12px;font-size:14px;line-height:1.4}
+  .swipe{display:flex!important}
+
+  .strip{grid-template-columns:repeat(3,1fr)}
+
+  /* menu : onglets sur une ligne, colles sous la barre */
+  .menu-head{margin-bottom:24px;gap:22px}
+  .tabs{position:sticky;top:58px;z-index:20;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+    margin:0 -20px;padding:10px 20px;background:var(--white);width:calc(100% + 40px)}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none;padding:10px 16px;font-size:12px}
+  /* display:contents pour que les onglets restent colles sur toute la carte */
+  .menu-head{display:contents}
+  .menu-head>div:first-child{margin-bottom:18px}
+  .tabs{margin-bottom:24px}
+  .group h3{font-size:21px;cursor:pointer;user-select:none;padding:14px 0 12px;margin-bottom:0}
+  .group h3.gap{margin-top:28px}
+  .group h3::after{content:"+";font-size:22px;font-weight:300;color:var(--navy);margin-left:auto;padding-left:10px;transition:transform .3s}
+  .group h3 small{margin-left:auto}
+  .group h3.open::after{transform:rotate(45deg)}
+  .fold{display:none}
+  .fold.show{display:block}
+  .cols .group+.group{margin-top:28px}
+  .item{padding:13px 0}
+  .item b{font-size:15px}
+  .course-body{padding:26px 22px}
+  .course .price{font-size:40px}
+  .course figure{min-height:180px;max-height:200px}
+
+  /* absinthe */
+  .ritual-pics{margin-top:28px;gap:8px}
+  .steps li{grid-template-columns:44px 1fr;padding:18px 0}
+  .steps li::before{font-size:24px}
+  .abs-list{margin-top:48px}
+  .abs-list div{padding:14px 14px 16px}
+  .abs-list i{font-size:22px}
+  .abs-list b{font-size:13px}
+
+  /* acces */
+  .dl div{grid-template-columns:1fr;gap:2px;padding:14px 0}
+  .dl dt{font-size:11px}
+  .map{min-height:260px}
+
+  .book-band{padding:72px 0}
+  .book-links{display:grid;grid-template-columns:1fr 1fr}
+  .book-links a{text-align:center;padding:14px 10px}
+  .tel{font-size:40px}
+
+  .foot{flex-direction:column;align-items:flex-start;gap:22px}
+  .foot nav{gap:18px 22px}
+  .foot-bot{flex-direction:column;gap:6px}
+}
+.swipe{display:none;align-items:center;gap:8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-top:14px}
+.swipe::after{content:"";width:28px;height:1px;background:currentColor}
+
+/* ---------- apparition ---------- */
+.in{animation:up .8s cubic-bezier(.22,1,.36,1) both;animation-delay:var(--d,0s)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.22,1,.36,1),transform .6s cubic-bezier(.22,1,.36,1)}
+.rise.seen{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .in,.hero-img img{animation:none}
+  .rise{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="emblem" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" stroke-width=".6" opacity=".6"/>
+    <path d="M20 29 V13 M20 17 C16 15 14 12 14 10 M20 17 C24 15 26 12 26 10 M20 22 C16.5 20.5 14.5 18 14 16 M20 22 C23.5 20.5 25.5 18 26 16" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#hero"><svg><use href="#emblem"/></svg><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#concept">Concept</a>
+      <a href="#menu">Menu</a>
+      <a href="#absinthe">Absinthe</a>
+      <a href="#access">Access</a>
+      <a class="book" href="#reserve">予約 / Reserve</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="sheet"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav aria-label="Menu mobile">
+    <a href="#concept">Concept <small>コンセプト</small></a>
+    <a href="#menu">Menu <small>メニュー</small></a>
+    <a href="#absinthe">Absinthe <small>アブサン</small></a>
+    <a href="#access">Access <small>アクセス</small></a>
+    <a href="#reserve">Reserve <small>ご予約</small></a>
+  </nav>
+  <div class="sheet-foot">
+    <p>KITTE大阪 B1F · JR大阪駅 直結<br>8:00 – 23:00 · 定休日なし</p>
+    <a class="btn amber" href="tel:0666768442" style="justify-content:center">06-6676-8442 に電話</a>
+  </div>
+</div>
+
+<div class="dock" id="dock">
+  <a href="tel:0666768442"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話</a>
+  <a class="main" href="https://www.hotpepper.jp/strJ003828988/" target="_blank" rel="noopener">席を予約する</a>
+</div>
+
+<main>
+
+  <section class="hero" id="hero">
+    <div class="hero-img"><img src="img/interior-lamps.jpg" alt="absinthe org. の店内。木のテーブルと吊り下げランプ"></div>
+    <div class="wrap hero-in">
+      <p class="eyebrow in" style="--d:.05s">KITTE Osaka · B1F · Mediterranean All-day Dining</p>
+      <h1 class="in" style="--d:.14s">Salad, grill<br>&amp; <b>absinthe.</b></h1>
+      <p class="hero-jp in" style="--d:.26s">野菜も、魚も、肉も。ひとつのテーブルで。<br>
+        シンプルに焼き上げる地中海料理と、約10種のアブサン。JR大阪駅直結のオールデイダイニング。</p>
+      <div class="hero-row in" style="--d:.36s">
+        <a class="btn amber" href="#reserve">席を予約する</a>
+        <a class="btn" href="#menu">メニューを見る</a>
+      </div>
+      <div class="facts in" style="--d:.46s">
+        <div><b>Open</b><span>毎日 · 定休日なし</span></div>
+        <div><b>Lunch</b><span>11:00 – 15:00</span></div>
+        <div><b>Dinner</b><span>17:00 – 23:00</span></div>
+        <div><b>Access</b><span>JR大阪駅 直結</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="concept">
+    <div class="wrap">
+      <div class="concept">
+        <div class="rise">
+          <p class="label">Concept</p>
+          <h2>Simple cooking,<br><b>for every table.</b><span class="jp">ヴィーガンから肉好きまで。</span></h2>
+          <p style="margin-top:28px">サラダ、タパス、魚のグリル、ステーキ。素材の味をそのまま活かすシンプルな調理で、地中海の食卓を梅田の地下に。</p>
+          <p>食の好みや考え方がちがう仲間とも、同じテーブルで同じ時間を楽しめるように。ヴィーガンメニュー、アレルギー表示、英語メニューもご用意しています。</p>
+          <p>朝のコーヒーから、ランチ、仕事帰りの一杯、100名までのパーティーまで。テイクアウトとデリバリーも承っています。</p>
+        </div>
+        <div class="mosaic rise">
+          <figure><img src="img/table-spread.jpg" alt="グリル料理とワインが並ぶテーブル" loading="lazy"></figure>
+          <figure><img src="img/interior-bar.jpg" alt="カーブを描くバーカウンター" loading="lazy"></figure>
+          <figure><img src="img/hummus-falafel.jpg" alt="ホムスとファラフェル" loading="lazy"></figure>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar rise">
+          <figure><img src="img/tapas-spread.jpg" alt="色とりどりのタパス" loading="lazy"></figure>
+          <div><p class="n">01</p><h3>Salad &amp; Tapas</h3><p>ホムス、ファラフェル、カルパッチョ、手作りピクルス。ワイン片手につまむ小皿たち。</p></div>
+        </article>
+        <article class="pillar rise">
+          <figure><img src="img/steak.jpg" alt="グリルしたステーキ" loading="lazy"></figure>
+          <div><p class="n">02</p><h3>Grill</h3><p>メイン料理はすべて鉄板とグリルで。高温で一気に焼き上げ、うまみを閉じ込めます。</p></div>
+        </article>
+        <article class="pillar rise">
+          <figure><img src="img/grilled-veg.jpg" alt="グリル野菜" loading="lazy"></figure>
+          <div><p class="n">03</p><h3>Vegan friendly</h3><p>大豆肉のケバブ、豆腐のシャクシュカ、ヴィーガンアップルパイ。選択肢はたっぷり。</p></div>
+        </article>
+      </div>
+      <p class="swipe">Swipe</p>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <figure><img src="img/salmon.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="img/glasses.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="img/lamb.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="img/counter.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="img/ajillo.jpg" alt="" loading="lazy"></figure>
+    <figure><img src="img/wood-wall.jpg" alt="" loading="lazy"></figure>
+  </div>
+
+  <section class="band white" id="menu">
+    <div class="wrap">
+      <div class="menu-head">
+        <div class="rise">
+          <p class="label">Menu</p>
+          <h2>Tonight's <b>table.</b><span class="jp">価格はすべて税込です。</span></h2>
+        </div>
+        <div class="tabs rise" role="tablist" aria-label="Menu">
+          <button role="tab" aria-selected="true" aria-controls="p-dinner" id="t-dinner">Dinner</button>
+          <button role="tab" aria-selected="false" aria-controls="p-lunch" id="t-lunch">Lunch</button>
+          <button role="tab" aria-selected="false" aria-controls="p-drinks" id="t-drinks">Drinks</button>
+          <button role="tab" aria-selected="false" aria-controls="p-cafe" id="t-cafe">Café &amp; Dessert</button>
+        </div>
+      </div>
+
+      <!-- Dinner -->
+      <div class="panel" role="tabpanel" id="p-dinner" aria-labelledby="t-dinner">
+        <div class="feat">
+          <figure><img src="img/roast-beef.jpg" alt="ローストビーフ" loading="lazy"><figcaption>ローストビーフ<em>¥1,300</em></figcaption></figure>
+          <figure><img src="img/lamb.jpg" alt="仔羊のグリル" loading="lazy"><figcaption>仔羊のグリル<em>¥3,800</em></figcaption></figure>
+          <figure><img src="img/seafood-skewer.jpg" alt="シーフード串" loading="lazy"><figcaption>シーフード串<em>¥2,500</em></figcaption></figure>
+          <figure><img src="img/shakshuka.jpg" alt="シャクシュカ" loading="lazy"><figcaption>シャクシュカ<em></em></figcaption></figure>
+        </div>
+        <div class="cols">
+          <div class="group">
+            <h3>Tapas <small>タパス</small></h3>
+            <div class="item"><b>タパスの盛り合わせ</b><em>¥1,800</em><span>いろいろな小皿をひと皿に。</span></div>
+            <div class="item"><b>ホムスとファラフェルの盛り合わせ<span class="v">VEGAN</span></b><em>¥1,500</em><span>ひよこ豆のディップとコロッケ、焼き野菜をピタパンで。辛みソースとヨーグルトソース。</span></div>
+            <div class="item"><b>ローストビーフ</b><em>¥1,300</em><span>ディナーの一番人気。早めのご注文を。</span></div>
+            <div class="item"><b>エビのアヒージョ</b><em>¥1,000</em></div>
+            <div class="item"><b>タコのピストゥ</b><em>¥950</em><span>ゆでダコとバジルソース。</span></div>
+            <div class="item"><b>マッシュルームのアヒージョ</b><em>¥900</em><span>アンチョビ風味のオイル煮込み。</span></div>
+            <div class="item"><b>サーモンのカルパッチョ</b><em>¥800</em></div>
+            <div class="item"><b>カプレーゼサラダ</b><em>¥700</em></div>
+            <div class="item"><b>真鯛のエスカベッシュ</b><em>¥600</em><span>甘酸っぱい南蛮漬け。</span></div>
+            <div class="item"><b>3種の野菜の副菜盛り合わせ<span class="v">VEGAN</span></b><em>¥600</em><span>人参のラペ、ブロッコリーのソテー、赤キャベツのマリネ。</span></div>
+            <div class="item"><b>スップリ<span class="v">VEGAN</span></b><em>¥600</em><span>イタリアのライスコロッケ。</span></div>
+            <div class="item"><b>オイルサーディンのブルスケッタ</b><em>¥600</em></div>
+            <div class="item"><b>自家製ピクルス<span class="v">VEGAN</span></b><em>¥500</em></div>
+            <div class="item"><b>チキンハムとハウスドレッシング</b><em>¥500</em></div>
+            <div class="item"><b>シャクシュカ / ヴィーガンシャクシュカ</b><em>—</em><span>ピリ辛トマト煮込みの卵とじ。ヴィーガンは卵の代わりに豆腐で。</span></div>
+          </div>
+          <div class="group">
+            <h3>Main Grill <small>すべて鉄板・グリル</small></h3>
+            <div class="item"><b>特製ステーキ</b><em>¥8,000</em><span>国産フィレ。</span></div>
+            <div class="item"><b>国産牛ステーキ 150g</b><em>¥4,500</em><span>ペッパークリームかオニオンソースで。</span></div>
+            <div class="item"><b>仔羊のグリル</b><em>¥3,800</em><span>ミントソースで。</span></div>
+            <div class="item"><b>グリルフィッシュ</b><em>¥3,500</em><span>その日の魚を丸ごと。</span></div>
+            <div class="item"><b>グリルポーク</b><em>¥2,800</em><span>三元豚のステーキ、おすすめはオニオンソース。</span></div>
+            <div class="item"><b>シーフード串</b><em>¥2,500</em><span>エビと帆立、タルタルとハリサマヨ。</span></div>
+            <div class="item"><b>チキンもも肉のステーキ</b><em>¥2,200</em><span>ハニーマスタードとサルサ。</span></div>
+            <div class="item"><b>ヴィーガンケバブ<span class="v">VEGAN</span></b><em>¥2,200</em><span>大豆肉とひよこ豆、アラビアンソース。</span></div>
+            <div class="item"><b>チキンスブラキ</b><em>¥2,000</em><span>鶏むね肉の串、パプリカソース。</span></div>
+
+            <h3 class="gap">Dessert <small>すべて手作り</small></h3>
+            <div class="item"><b>りんご丸ごとアップルパイ</b><em>¥1,500</em></div>
+          </div>
+        </div>
+        <div class="course rise">
+          <figure><img src="img/tapas-spread.jpg" alt="コース料理" loading="lazy"></figure>
+          <div class="course-body">
+            <div class="price">¥5,500<small>〜</small></div>
+            <p><b>コース + 飲み放題</b>野菜・魚・肉がひとつのテーブルに揃うコース。25種以上のカクテルとワインが飲み放題。宴会・貸切のご相談もどうぞ。</p>
+            <a class="btn amber" href="#reserve">予約する</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lunch -->
+      <div class="panel" role="tabpanel" id="p-lunch" aria-labelledby="t-lunch" hidden>
+        <div class="feat">
+          <figure><img src="img/lunch-chicken.jpg" alt="グリルチキンランチ" loading="lazy"><figcaption>グリルチキンランチ<em>¥1,500</em></figcaption></figure>
+          <figure><img src="img/vegan-lunch.jpg" alt="ヴィーガンランチ" loading="lazy"><figcaption>ヴィーガンランチ<em>¥1,600</em></figcaption></figure>
+          <figure><img src="img/grill-fish.jpg" alt="グリルフィッシュ" loading="lazy"><figcaption>グリルフィッシュランチ<em>¥1,950</em></figcaption></figure>
+          <figure><img src="img/souvlaki.jpg" alt="ケバブ" loading="lazy"><figcaption>ビーフケバブランチ<em>¥1,900</em></figcaption></figure>
+        </div>
+        <div class="cols">
+          <div class="group">
+            <h3>Lunch <small>11:00 – 15:00</small></h3>
+            <div class="item"><b>グリルチキンランチ</b><em>¥1,500</em></div>
+            <div class="item"><b>ヴィーガンランチ<span class="v">VEGAN</span></b><em>¥1,600</em></div>
+            <div class="item"><b>ビーフケバブランチ</b><em>¥1,900</em></div>
+            <div class="item"><b>グリルフィッシュランチ</b><em>¥1,950</em></div>
+            <div class="item"><b>ヴィーガンケバブランチ<span class="v">VEGAN</span></b><em>¥2,000</em></div>
+            <div class="item"><b>ステーキランチ</b><em>¥3,400</em></div>
+          </div>
+          <div class="group">
+            <h3>Drink set <small>ランチにプラス</small></h3>
+            <div class="item"><b>コーヒー / アイスコーヒー</b><em>+¥300</em></div>
+            <div class="item"><b>ティー / アイスティー</b><em>+¥300</em></div>
+            <div class="item"><b>オレンジ · グレープフルーツ · パイナップル · マンゴー</b><em>+¥300</em></div>
+            <div class="item"><b>グァバ · ブラッドオレンジ</b><em>+¥500</em></div>
+            <p class="note">平日ランチはクーポン提示でワンドリンクサービス（ホットペッパー）。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="panel" role="tabpanel" id="p-drinks" aria-labelledby="t-drinks" hidden>
+        <div class="cols">
+          <div class="group">
+            <h3>Absinthe cocktails</h3>
+            <div class="item"><b>アブサン ミュール</b><em>¥1,000</em></div>
+            <div class="item"><b>セクスプレッソ</b><em>¥1,200</em></div>
+            <div class="item"><b>ヘミングウェイ</b><em>¥1,500</em></div>
+            <div class="item"><b>メロン グリーンフェアリー</b><em>¥1,500</em></div>
+            <div class="item"><b>アブサン パッション</b><em>¥1,500</em></div>
+            <div class="item"><b>アブサン モヒート</b><em>¥1,500</em></div>
+
+            <h3 class="gap">Wine &amp; Beer</h3>
+            <div class="item"><b>スパークリングワイン</b><em>¥1,000</em></div>
+            <div class="item"><b>白ワイン / 赤ワイン</b><em>¥800</em></div>
+            <div class="item"><b>サングリア</b><em>¥800</em><span>デキャンタ ¥2,000</span></div>
+            <div class="item"><b>サッポロ黒ラベル</b><em>¥660</em></div>
+          </div>
+          <div class="group">
+            <h3>Whisky <small>ストレート · ロック · ソーダ …</small></h3>
+            <div class="item"><b>山崎 12年 / 白州 12年</b><em>¥3,500</em></div>
+            <div class="item"><b>響 ブレンダーズチョイス</b><em>¥3,500</em></div>
+            <div class="item"><b>マッカラン 12年</b><em>¥2,500</em></div>
+            <div class="item"><b>響 ジャパニーズハーモニー</b><em>¥2,000</em></div>
+            <div class="item"><b>山崎 / 白州</b><em>¥1,800</em></div>
+            <div class="item"><b>ラフロイグ 10年</b><em>¥1,500</em></div>
+            <div class="item"><b>知多</b><em>¥1,300</em></div>
+            <div class="item"><b>イチローズモルト · グレンリベット 12年</b><em>¥1,000</em></div>
+            <div class="item"><b>シーバス 12年</b><em>¥900</em></div>
+            <div class="item"><b>メーカーズマーク</b><em>¥800</em></div>
+            <div class="item"><b>バランタイン · I.W.ハーパー · ジャックダニエル · ジェムソン</b><em>¥700</em></div>
+
+            <h3 class="gap">Non-alcohol</h3>
+            <div class="item"><b>ヴァージン モヒート · キウイ · ピニャコラーダ</b><em>¥1,000</em></div>
+            <div class="item"><b>ヴァージン フローズンマルガリータ</b><em>¥1,000</em><span>ミックスベリー / パッションフルーツ</span></div>
+            <div class="item"><b>イタリアンソーダ</b><em>¥800</em><span>カシス、ストロベリー、パッション、ブラッドオレンジ、パイン、キウイ、マンゴー、ピーチ</span></div>
+            <div class="item"><b>レモネード · マンゴーラッシー</b><em>¥900</em></div>
+          </div>
+        </div>
+        <p class="note">アブサンのストレートは <a href="#absinthe">こちら</a>。</p>
+      </div>
+
+      <!-- Café -->
+      <div class="panel" role="tabpanel" id="p-cafe" aria-labelledby="t-cafe" hidden>
+        <div class="feat">
+          <figure><img src="img/apple-pie.jpg" alt="アップルパイ" loading="lazy"><figcaption>アップルパイ<em>¥1,200</em></figcaption></figure>
+          <figure><img src="img/counter.jpg" alt="バーカウンター" loading="lazy"><figcaption>Café &amp; Bar<em></em></figcaption></figure>
+        </div>
+        <div class="cols">
+          <div class="group">
+            <h3>Café</h3>
+            <div class="item"><b>エスプレッソ · アメリカーノ</b><em>¥550</em></div>
+            <div class="item"><b>カプチーノ</b><em>¥650</em></div>
+            <div class="item"><b>カフェラテ · ソイラテ</b><em>¥700</em></div>
+            <div class="item"><b>カフェモカ · キャラメルラテ</b><em>¥800</em></div>
+            <div class="item"><b>ホットチョコレート</b><em>¥900</em></div>
+            <div class="item"><b>オリジナルブレンドティー</b><em>¥550 / ¥700</em></div>
+            <div class="item"><b>チャイ · アールグレイ</b><em>¥700</em></div>
+            <div class="item"><b>アイスフルーツティー</b><em>¥700</em><span>パッションフルーツ / カシス / マンゴー</span></div>
+          </div>
+          <div class="group">
+            <h3>Dessert</h3>
+            <div class="item"><b>アップルパイ</b><em>¥1,200</em><span>パイクラストで焼いた丸ごとのりんご。</span></div>
+            <div class="item"><b>ヴィーガンアップルパイ<span class="v">VEGAN</span></b><em>¥1,200</em><span>デーツ入りのクラストで、豆乳アイスを添えて。</span></div>
+            <div class="item"><b>ガトーショコラ</b><em>¥1,100</em><span>自家製の濃厚チョコレートケーキ、バニラアイス添え。</span></div>
+            <p class="note">記念日のメッセージプレート ¥1,650 — 予約時にお知らせください。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band char" id="absinthe">
+    <div class="wrap">
+      <div class="ritual">
+        <div class="ritual-intro rise">
+          <p class="label">Absinthe</p>
+          <h2>The spirit<br><b>behind the name.</b><span class="jp">店名の由来、アブサン。</span></h2>
+          <p>ニガヨモギやアニスなどのハーブを漬け込み、再蒸留したリキュール。度数53%から72%まで、約10種類を揃えています。初めての方はアブサンミュールやヘミングウェイから。</p>
+          <div class="ritual-pics">
+            <figure class="wide"><img src="img/bottles.jpg" alt="ボトルの並び" loading="lazy"></figure>
+            <figure><img src="img/glasses.jpg" alt="天井から吊るされたグラス" loading="lazy"></figure>
+            <figure><img src="img/counter.jpg" alt="バーカウンター" loading="lazy"></figure>
+          </div>
+        </div>
+        <ol class="steps rise">
+          <li><div><b>スプーンに角砂糖</b><span>グラスにアブサンスプーンを渡し、角砂糖をひとつ。</span></div></li>
+          <li><div><b>アブサンを注ぐ</b><span>お好みの一本を、砂糖の上からゆっくりと。</span></div></li>
+          <li><div><b>炎</b><span>砂糖に火を灯し、キャラメルのように溶かします。</span></div></li>
+          <li><div><b>冷水を加える</b><span>透明な緑が、白く濁っていく「ルーシュ」を眺めて。</span></div></li>
+          <li><div><b>ひと混ぜして完成</b><span>香りが開いたところで、どうぞ。</span></div></li>
+        </ol>
+      </div>
+
+      <div class="abs-list rise" aria-label="アブサン一覧">
+        <div><i>55%</i><b>Absinthe 55</b><small>¥1,000</small></div>
+        <div><i>69%</i><b>Grande Absente</b><small>¥1,000</small></div>
+        <div><i>68%</i><b>Pernod</b><small>¥1,000</small></div>
+        <div><i>69%</i><b>ミス アブサン トラディショナル</b><small>¥1,200</small></div>
+        <div><i>60%</i><b>Fleur d'Absinthe</b><small>¥1,500</small></div>
+        <div><i>53%</i><b>Kübler</b><small>¥1,500</small></div>
+        <div><i>72%</i><b>Kübler Verte Suisse</b><small>¥1,800</small></div>
+        <div><i>69%</i><b>La Clandestine</b><small>¥1,800</small></div>
+        <div><i>68%</i><b>Artemisia Angélique</b><small>¥1,800</small></div>
+        <div><i>65%</i><b>Butterfly Absinthe</b><small>¥1,800</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="scenes">
+    <div class="wrap">
+      <div class="rise">
+        <p class="label">Any time</p>
+        <h2>From morning coffee<br><b>to a party of 100.</b></h2>
+      </div>
+      <div class="scenes">
+        <article class="scene rise"><figure><img src="img/interior-tables.jpg" alt="朝の店内" loading="lazy"></figure><div><p class="t">Morning</p><h3>朝のカフェ</h3><p>KITTE大阪の開館とともにオープン。出勤前のコーヒーとチャイに。</p></div></article>
+        <article class="scene rise"><figure><img src="img/vegan-lunch.jpg" alt="ランチプレート" loading="lazy"></figure><div><p class="t">Lunch</p><h3>ランチ &amp; テイクアウト</h3><p>グリルプレートにファラフェルサラダ、サンドイッチ、ランチBOX。Uber Eatsでも。</p></div></article>
+        <article class="scene rise"><figure><img src="img/interior-bar.jpg" alt="夜のバーカウンター" loading="lazy"></figure><div><p class="t">Dinner</p><h3>カウンターで一杯</h3><p>ボトルが並ぶバーカウンターとテラス席。おひとりさまも、デートも、記念日も。</p></div></article>
+        <article class="scene rise"><figure><img src="img/table-spread.jpg" alt="パーティー料理" loading="lazy"></figure><div><p class="t">Party</p><h3>貸切 · 宴会</h3><p>着席なら横並び26名まで、立食なら最大100名。コースと飲み放題でご相談ください。</p></div></article>
+      </div>
+      <p class="swipe">Swipe</p>
+    </div>
+  </section>
+
+  <section class="band white" id="access">
+    <div class="wrap">
+      <div class="rise" style="margin-bottom:44px">
+        <p class="label">Access</p>
+        <h2>KITTE Osaka, <b>B1F.</b><span class="jp">白く光る「absinthe org.」の看板が目印です。</span></h2>
+      </div>
+      <div class="info">
+        <dl class="dl rise">
+          <div><dt>Address</dt><dd>〒530-0001<br>大阪府大阪市北区梅田3-2-2<br>KITTE大阪 B1F</dd></div>
+          <div><dt>Access</dt><dd>JR大阪駅 直結<br>西梅田駅 · 阪神大阪梅田駅 徒歩2分<br>北新地駅 徒歩5分 · 東梅田駅 徒歩7分</dd></div>
+          <div><dt>Hours</dt><dd>8:00 – 23:00（最終入店 · L.O. 22:00）<br>ランチ 11:00 – 15:00<br>定休日なし（KITTE大阪に準ずる）</dd></div>
+          <div><dt>Tel</dt><dd><a href="tel:0666768442">06-6676-8442</a></dd></div>
+          <div><dt>Seats</dt><dd>64席（テーブル 40 · カウンター 4 · スタンディング 20）<br>テラス席あり · 貸切可 · 全席禁煙</dd></div>
+          <div><dt>Budget</dt><dd>ランチ ¥1,200〜 · ディナー ¥3,000〜</dd></div>
+          <div><dt>Payment</dt><dd>VISA · Master · AMEX · Diners · JCB<br>交通系IC · iD · QUICPay · Apple Pay<br>PayPay · 楽天ペイ · d払い · au PAY · メルペイ</dd></div>
+          <div><dt>Other</dt><dd>ヴィーガンメニュー · 英語メニュー · Wi-Fi · お子様連れ歓迎</dd></div>
+        </dl>
+        <div class="where rise">
+          <figure><img src="img/sign.jpg" alt="KITTE大阪 B1Fの absinthe org. の看板" loading="lazy"></figure>
+          <div class="map">
+            <iframe title="absinthe org. の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=KITTE%E5%A4%A7%E9%98%AA%20absinthe%20org&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-band" id="reserve">
+    <div class="bg"><img src="img/interior-tables.jpg" alt="" loading="lazy"></div>
+    <div class="wrap book-in">
+      <div class="rise">
+        <p class="label" style="color:var(--amber-lt)">Reservation</p>
+        <h2>Reserve <b>a table.</b><span class="jp" style="color:rgba(255,255,255,.65)">営業時間外はネット予約が便利です。</span></h2>
+      </div>
+      <div class="rise">
+        <a class="tel" href="tel:0666768442">06-6676-8442</a>
+        <div class="book-links">
+          <a class="main" href="https://www.hotpepper.jp/strJ003828988/" target="_blank" rel="noopener">Hotpepper</a>
+          <a href="https://tabelog.com/osaka/A2701/A270101/27142742/" target="_blank" rel="noopener">食べログ</a>
+          <a href="https://akr4211478981.owst.jp/" target="_blank" rel="noopener">公式予約</a>
+          <a href="https://www.instagram.com/absinthe_org/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p class="book-note">記念日のメッセージプレートもご用意しています。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="logo" href="#top"><svg><use href="#emblem"/></svg><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
+      <nav aria-label="Pied de page">
+        <a href="#menu">Menu</a>
+        <a href="#absinthe">Absinthe</a>
+        <a href="#access">Access</a>
+        <a href="https://www.instagram.com/absinthe_org/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 absinthe org. Salad &amp; Grill</span>
+      <span>KITTE大阪 B1F · 大阪市北区梅田3-2-2</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var t=document.getElementById('top');
+  function bar(){ t.classList.toggle('solid',scrollY>40) }
+  addEventListener('scroll',bar,{passive:true}); bar();
+
+  // menu plein ecran
+  var burger=document.getElementById('burger'), sheet=document.getElementById('sheet');
+  function menu(open){
+    document.documentElement.classList.toggle('menu-open',open);
+    burger.setAttribute('aria-expanded',open); sheet.setAttribute('aria-hidden',!open);
+  }
+  burger.addEventListener('click',function(){ menu(!document.documentElement.classList.contains('menu-open')) });
+  sheet.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ menu(false) }) });
+  addEventListener('keydown',function(e){ if(e.key==='Escape') menu(false) });
+
+  // barre d'action : visible une fois le hero passe, cachee sur la zone de reservation
+  var dock=document.getElementById('dock'), hero=document.getElementById('hero'), rsv=document.getElementById('reserve');
+  function dockUpdate(){
+    var past=hero.getBoundingClientRect().bottom<80;
+    var r=rsv.getBoundingClientRect(), inRsv=r.top<innerHeight && r.bottom>0;
+    dock.classList.toggle('on',past && !inRsv);
+  }
+  addEventListener('scroll',dockUpdate,{passive:true}); dockUpdate();
+
+  // carte repliable sur mobile : chaque rubrique s'ouvre au toucher, la premiere de chaque onglet est ouverte
+  if(matchMedia('(max-width:760px)').matches){
+    document.querySelectorAll('.panel .group').forEach(function(g){
+      var kids=[].slice.call(g.children), cur=null, first=true;
+      kids.forEach(function(k){
+        if(k.tagName==='H3'){
+          cur=document.createElement('div'); cur.className='fold';
+          k.after(cur); k.setAttribute('role','button'); k.tabIndex=0;
+          var box=cur, h=k;
+          var panelFirst=g===g.closest('.panel').querySelector('.group') && first;
+          if(panelFirst){ box.classList.add('show'); h.classList.add('open') }
+          first=false;
+          function t(){ box.classList.toggle('show'); h.classList.toggle('open') }
+          h.addEventListener('click',t);
+          h.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); t() } });
+        } else if(cur){ cur.appendChild(k) }
+      });
+    });
+  }
+
+  // onglets du menu
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  tabs.forEach(function(b){
+    b.addEventListener('click',function(){
+      tabs.forEach(function(x){
+        var on=x===b;
+        x.setAttribute('aria-selected',on);
+        document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
+      });
+      document.querySelectorAll('.panel:not([hidden]) .rise').forEach(function(e){e.classList.add('seen')});
+    });
+  });
+
+  var el=document.querySelectorAll('.rise');
+  if(!('IntersectionObserver' in window)){ el.forEach(function(e){e.classList.add('seen')}); return }
+  var io=new IntersectionObserver(function(ent){
+    ent.forEach(function(x,i){
+      if(x.isIntersecting){
+        setTimeout(function(){ x.target.classList.add('seen') }, i*60);
+        io.unobserve(x.target);
+      }
+    });
+  },{rootMargin:'0px 0px -6% 0px'});
+  el.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
