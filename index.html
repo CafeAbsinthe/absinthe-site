@@ -44,7 +44,7 @@ img{display:block;max-width:100%}
 
 /* ---------- logo (d'apres l'enseigne : embleme rond + minuscules) ---------- */
 .logo{display:flex;align-items:center;gap:12px;color:#fff}
-.logo svg{width:34px;height:34px;flex:none}
+.logo .mark{width:36px;height:36px;flex:none;background:currentColor;-webkit-mask:url(img/logo-tree.png) center/contain no-repeat;mask:url(img/logo-tree.png) center/contain no-repeat}
 .logo b{font-weight:400;font-size:22px;letter-spacing:.02em;line-height:1}
 .logo small{display:block;font-size:9px;letter-spacing:.34em;color:rgba(255,255,255,.6);margin-top:5px;font-weight:500}
 
@@ -279,7 +279,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
   body{font-size:15px}
   .burger{display:block}
   .nav a.book{display:none}
-  .logo svg{width:30px;height:30px}
+  .logo .mark{width:32px;height:32px}
   .logo b{font-size:19px}
   .top-in{padding-top:10px;padding-bottom:10px}
 
@@ -402,7 +402,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 
 <header class="top" id="top">
   <div class="wrap top-in">
-    <a class="logo" href="#hero"><svg><use href="#emblem"/></svg><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
+    <a class="logo" href="#hero"><i class="mark" aria-hidden="true"></i><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
     <nav class="nav" aria-label="Menu principal">
       <a href="#concept">Concept</a>
       <a href="#menu">Menu</a>
@@ -834,7 +834,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="logo" href="#top"><svg><use href="#emblem"/></svg><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
+      <a class="logo" href="#top"><i class="mark" aria-hidden="true"></i><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
       <nav aria-label="Pied de page">
         <a href="#menu">Menu</a>
         <a href="#absinthe">Absinthe</a>
