@@ -506,6 +506,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
         <div class="tabs rise" role="tablist" aria-label="Menu">
           <button role="tab" aria-selected="true" aria-controls="p-dinner" id="t-dinner">Dinner &amp; Bar</button>
           <button role="tab" aria-selected="false" aria-controls="p-lunch" id="t-lunch">Lunch &amp; Cafe</button>
+          <button role="tab" aria-selected="false" aria-controls="p-deli" id="t-deli">Salad &amp; Sandwich</button>
           <button role="tab" aria-selected="false" aria-controls="p-drinks" id="t-drinks">Drinks</button>
           <button role="tab" aria-selected="false" aria-controls="p-cafe" id="t-cafe">Café &amp; Dessert</button>
         </div>
@@ -591,6 +592,57 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
             <p class="note">平日ランチはクーポン提示でワンドリンクサービス（ホットペッパー）。</p>
           </div>
         </div>
+      </div>
+
+      <!-- Salad & Sandwich -->
+      <div class="panel" role="tabpanel" id="p-deli" aria-labelledby="t-deli" hidden>
+        <div class="cols">
+          <div class="group">
+            <h3>Salad <small>Regular / Large</small></h3>
+            <div class="item"><b>ファラフェルサラダ<span class="v">VEGAN</span></b><em>¥1,000 / ¥1,150</em><span>サラダ、トマト、きゅうり、ピクルス、ラタトゥーユ、レッドキャベツマリネ、ファラフェル、ホムス。おすすめ：テヒニ・スパイシーテヒニ</span></div>
+            <div class="item"><b>プロテインサラダ</b><em>¥1,150 / ¥1,300</em><span>サラダ、自家製チキンハム、枝豆、アボカド、キャロットラペ、ブロッコリーマリネ、卵。おすすめ：アブサンオリジナル</span></div>
+            <div class="item"><b>メキシカンサラダ<span class="v">VEGAN</span></b><em>¥1,100 / ¥1,250</em><span>サラダ、トマト、きゅうり、アボカド、レッドオニオン、ミックスビーンズ、ハラペーニョ、大豆ミート。おすすめ：スパイシーテヒニ</span></div>
+            <div class="item"><b>地中海サラダ</b><em>¥1,250 / ¥1,400</em><span>サラダ、フェズチキン、フェタチーズ、トマト、レッドオニオン、ブラックオリーブ。おすすめ：グリーク</span></div>
+            <div class="item"><b>イタリアンサラダ</b><em>¥1,350 / ¥1,500</em><span>サラダ、生ハム、モッツァレラ、トマト、バジルチキン、ブラックオリーブ、バジルパスタ。おすすめ：バジル</span></div>
+            <div class="item"><b>アサイーボウル</b><em>¥1,400</em><span>アサイー、バナナ、ミックスベリー、マンゴー、フルーツグラノーラ、グリークヨーグルト、はちみつ</span></div>
+
+            <h3 class="gap">Set <small>サラダ・サンドにプラス</small></h3>
+            <div class="item"><b>ピタパンセット</b><em>+¥400</em></div>
+            <div class="item"><b>スープセット</b><em>+¥200</em></div>
+            <div class="item"><b>フライドポテトセット</b><em>+¥500</em></div>
+            <div class="item"><b>サラダ 20g 増量</b><em>+¥100</em></div>
+
+            <h3 class="gap">Dressing <small>増量 +¥100</small></h3>
+            <div class="item"><b>アブサンオリジナル<span class="v">VEGAN</span></b><em></em><span>アップル＆オニオン</span></div>
+            <div class="item"><b>グリーク<span class="v">VEGAN</span></b><em></em><span>スイート＆ヴィネガー</span></div>
+            <div class="item"><b>バジル</b><em></em><span>バジル＆オニオン</span></div>
+            <div class="item"><b>テヒニ<span class="v">VEGAN</span></b><em></em><span>中東のごまドレッシング</span></div>
+            <div class="item"><b>スパイシーテヒニ<span class="v">VEGAN</span></b><em></em><span>スパイシーな中東のごまドレッシング</span></div>
+          </div>
+          <div class="group">
+            <h3>Sandwich <small>ピタに変更 +¥100</small></h3>
+            <div class="item"><b>ファラフェルピタサンド<span class="v">VEGAN</span></b><em>¥1,200</em><span>ピタパン、サラダ、ホムス、ファラフェル、ラタトゥーユ、レッドキャベツ、トマト、きゅうり、ピクルス、テヒニ。スパイシーソースに変更可</span></div>
+            <div class="item"><b>チキンアボカドサンド</b><em>¥1,250</em><span>サラダ、自家製チキンハム、アボカド、キャロットラペ、卵、マヨネーズ、アブサンオリジナル</span></div>
+            <div class="item"><b>メキシカンサンド<span class="v">VEGAN</span></b><em>¥1,200</em><span>サラダ、トマト、きゅうり、アボカド、レッドオニオン、ハラペーニョ、大豆ミート、スパイシーテヒニ。ピリ辛</span></div>
+            <div class="item"><b>地中海サンド</b><em>¥1,350</em><span>サラダ、フェズチキン、フェタチーズ、トマト、レッドオニオン、ブラックオリーブ、マヨネーズ</span></div>
+            <div class="item"><b>イタリアンサンド</b><em>¥1,450</em><span>サラダ、生ハム、モッツァレラ、トマト、ブラックオリーブ、マヨネーズ、バジルソース</span></div>
+            <div class="item"><b>チキンラップ</b><em>¥600</em><span>トルティーヤ、サラダ、自家製チキンハム、キャロットラペ、レッドキャベツマリネ、アブサンドレッシング</span></div>
+            <div class="item"><b>ヴィーガンラップ<span class="v">VEGAN</span></b><em>¥600</em><span>トルティーヤ、サラダ、大豆ミート、キャロットラペ、レッドキャベツマリネ、アブサンドレッシング。スパイシーソースに変更可</span></div>
+
+            <h3 class="gap">Hummus <small>ピタパン付き</small></h3>
+            <div class="item"><b>フムス スタンダード<span class="v">VEGAN</span></b><em>¥800</em><span>フムスをたっぷりディップしてお楽しみください。</span></div>
+            <div class="item"><b>フムス グリルベジタブル<span class="v">VEGAN</span></b><em>¥1,200</em><span>フムス、グリル野菜、アラビアンソース</span></div>
+            <div class="item"><b>フムス＆ファラフェル<span class="v">VEGAN</span></b><em>¥1,200</em><span>フムス、ファラフェル、アラビアンソース</span></div>
+            <div class="item"><b>フムス＆ミンチ</b><em>¥1,200</em><span>フムス、ビーフミンチ、アラビアンソース</span></div>
+
+            <h3 class="gap">Topping <small>サラダ・サンドに追加</small></h3>
+            <div class="item"><b>ファラフェル · トマト · きゅうり · アーリーレッド · 枝豆 · ピクルス · ブラックオリーブ</b><em>+¥100</em></div>
+            <div class="item"><b>フムス · レッドキャベツ · キャロットラペ · ラタトゥーユ · ブロッコリーマリネ</b><em>+¥150</em></div>
+            <div class="item"><b>チキンハム · バジルパスタ · 大豆ミート · アボカド · ゆで卵 · フェタチーズ</b><em>+¥200</em></div>
+            <div class="item"><b>生ハム · フェズチキン · モッツァレラチーズ</b><em>+¥300</em></div>
+          </div>
+        </div>
+        <p class="note">テイクアウト・イートインどちらもOK。</p>
       </div>
 
       <!-- Drinks -->
