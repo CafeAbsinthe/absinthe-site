@@ -142,6 +142,9 @@ h2 .jp{display:block;font-size:15px;font-weight:500;letter-spacing:.06em;color:v
 .tabs button:hover{border-color:var(--navy)}
 .tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .panel[hidden]{display:none}
+.banner{margin:0 0 28px;aspect-ratio:2/1;overflow:hidden;background:var(--char)}
+.banner img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.banner{aspect-ratio:3/2}}
 .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:52px}
 .feat figure{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--char)}
 .feat img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
@@ -514,6 +517,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 
       <!-- Dinner -->
       <div class="panel" role="tabpanel" id="p-dinner" aria-labelledby="t-dinner">
+        <figure class="banner"><img src="img/table-dinner.jpg" alt="ステーキ、ラム、グリルフィッシュ、フムスが並ぶディナーのテーブル" loading="lazy"></figure>
         <div class="feat">
           <figure><img src="img/roast-beef.jpg" alt="ローストビーフ" loading="lazy"><figcaption>ローストビーフ<em>¥1,300</em></figcaption></figure>
           <figure><img src="img/lamb.jpg" alt="仔羊のグリル" loading="lazy"><figcaption>仔羊のグリル<em>¥3,800</em></figcaption></figure>
@@ -567,6 +571,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 
       <!-- Lunch -->
       <div class="panel" role="tabpanel" id="p-lunch" aria-labelledby="t-lunch" hidden>
+        <figure class="banner"><img src="img/table-lunch.jpg" alt="サラダとサンドイッチ、ワインが並ぶランチのテーブル" loading="lazy"></figure>
         <div class="feat">
           <figure><img src="img/lunch-chicken.jpg" alt="グリルチキンランチ" loading="lazy"><figcaption>グリルチキンランチ<em>¥1,500</em></figcaption></figure>
           <figure><img src="img/vegan-lunch.jpg" alt="ヴィーガンランチ" loading="lazy"><figcaption>ヴィーガンランチ<em>¥1,600</em></figcaption></figure>
@@ -597,8 +602,8 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
       <!-- Salad & Sandwich -->
       <div class="panel" role="tabpanel" id="p-deli" aria-labelledby="t-deli" hidden>
         <div class="feat">
-          <figure><img src="img/protein-salad.jpg" alt="プロテインサラダ" loading="lazy"><figcaption>プロテインサラダ<em>¥1,150〜</em></figcaption></figure>
-          <figure><img src="img/med-salad.jpg" alt="地中海サラダ" loading="lazy"><figcaption>地中海サラダ<em>¥1,250〜</em></figcaption></figure>
+          <figure><img src="img/falafel-plate.jpg" alt="ファラフェルサラダ" loading="lazy"><figcaption>ファラフェルサラダ<em>¥1,000〜</em></figcaption></figure>
+          <figure><img src="img/med-plate.jpg" alt="地中海サラダ" loading="lazy"><figcaption>地中海サラダ<em>¥1,250〜</em></figcaption></figure>
           <figure><img src="img/italian-salad.jpg" alt="イタリアンサラダ" loading="lazy"><figcaption>イタリアンサラダ<em>¥1,350〜</em></figcaption></figure>
           <figure><img src="img/hummus-mince.jpg" alt="フムス＆ミンチ" loading="lazy"><figcaption>フムス＆ミンチ<em>¥1,200</em></figcaption></figure>
         </div>
