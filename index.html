@@ -142,6 +142,20 @@ h2 .jp{display:block;font-size:15px;font-weight:500;letter-spacing:.06em;color:v
 .tabs button:hover{border-color:var(--navy)}
 .tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .panel[hidden]{display:none}
+.xmas-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 18px}
+.xmas-photos figure{aspect-ratio:3/2;overflow:hidden}
+.xmas-photos img{width:100%;height:100%;object-fit:cover}
+.xmas-note{font-size:12.5px;color:rgba(255,255,255,.5);margin-bottom:40px}
+.xmas-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.xmas-card{border:1px solid var(--line-d);padding:30px 28px;display:flex;flex-direction:column;gap:14px}
+.xmas-card h3{font-size:21px;font-weight:500}
+.xmas-card .price{font-size:40px;font-weight:300;line-height:1;color:var(--amber-lt)}
+.xmas-card .price small{font-size:13px;color:rgba(255,255,255,.6);margin-left:6px}
+.xmas-card ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line-d)}
+.xmas-card li{padding:10px 0;border-bottom:1px dotted var(--line-d);font-size:14.5px;color:rgba(255,255,255,.85)}
+.xmas-extra{margin-top:36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;color:rgba(255,255,255,.78);font-size:14.5px}
+.xmas-extra b{color:#fff;font-weight:600}
+@media(max-width:860px){.xmas-photos,.xmas-cards,.xmas-extra{grid-template-columns:1fr}}
 .banner{margin:0 0 28px;aspect-ratio:2/1;overflow:hidden;background:var(--char)}
 .banner img{width:100%;height:100%;object-fit:cover}
 @media(max-width:860px){.banner{aspect-ratio:3/2}}
@@ -404,6 +418,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
   <div class="wrap top-in">
     <a class="logo" href="#hero"><i class="mark" aria-hidden="true"></i><span><b>absinthe org.</b><small>SALAD &amp; GRILL</small></span></a>
     <nav class="nav" aria-label="Menu principal">
+      <a href="#christmas">Christmas</a>
       <a href="#concept">Concept</a>
       <a href="#menu">Menu</a>
       <a href="#absinthe">Absinthe</a>
@@ -416,6 +431,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 
 <div class="sheet" id="sheet" aria-hidden="true">
   <nav aria-label="Menu mobile">
+    <a href="#christmas">Christmas <small>クリスマス</small></a>
     <a href="#concept">Concept <small>コンセプト</small></a>
     <a href="#menu">Menu <small>メニュー</small></a>
     <a href="#absinthe">Absinthe <small>アブサン</small></a>
@@ -451,6 +467,32 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
         <div><b>Lunch &amp; Cafe</b><span>11:00 – 17:00</span></div>
         <div><b>Dinner &amp; Bar</b><span>17:00 – 23:00</span></div>
         <div><b>Access</b><span>JR大阪駅 直結</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band char" id="christmas">
+    <div class="wrap">
+      <div class="rise">
+        <p class="label">Christmas</p>
+        <h2>Christmas <b>courses.</b><span class="jp">クリスマスは3種類のコースをご用意しています。</span></h2>
+      </div>
+      <div class="xmas-photos rise">
+        <figure><img src="img/xmas-candle.jpg" alt="ブイヤベースとステーキ、ワインが並ぶクリスマスのテーブル" loading="lazy"></figure>
+        <figure><img src="img/xmas-white.jpg" alt="骨付きチキンのコンフィと前菜、デザートのテーブル" loading="lazy"></figure>
+      </div>
+      <p class="xmas-note">※ 写真はイメージです。</p>
+      <div class="xmas-cards rise">
+          <article class="xmas-card"><h3>カジュアルホワイトコース</h3><div class="price">¥4,000<small>90分制</small></div><ul><li>前菜3種盛り合わせ</li><li>ブイヤベースリゾット</li><li>骨付きチキンのコンフィ</li><li>デザート</li></ul></article>
+          <article class="xmas-card"><h3>ホワイトコース</h3><div class="price">¥6,000<small>120分制</small></div><ul><li>前菜3種盛り合わせ</li><li>シェフ特製の温菜</li><li>ブイヤベースリゾット</li><li>骨付きチキンのコンフィ</li><li>デザート盛り合わせ</li></ul></article>
+          <article class="xmas-card"><h3>キャンドルコース</h3><div class="price">¥9,000<small>120分制</small></div><ul><li>前菜3種盛り合わせ</li><li>シェフ特製の温菜</li><li>ブイヤベース</li><li>国産牛のステーキ</li><li>デザート盛り合わせ</li></ul></article>
+      </div>
+      <div class="xmas-extra rise">
+        <div>
+          <p><b>飲み放題をプラス</b>　カジュアル 90分 +¥1,500 · ホワイト / キャンドル 120分 +¥2,000</p>
+          <p style="margin-top:8px"><b>OZmallからのご予約</b>　コース料金 +¥1,000 でスパークリングワイン付き（ソフトドリンクへの変更も可）</p>
+        </div>
+        <a class="btn amber" href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=27142742" target="_blank" rel="noopener">クリスマスを予約する</a>
       </div>
     </div>
   </section>
