@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>absinthe org. Salad &amp; Grill — KITTE大阪 B1F</title>
-<meta name="description" content="KITTE大阪 B1Fの地中海オールデイダイニング。サラダ、タパス、グリル、そして約10種のアブサン。ヴィーガンから肉好きまで。JR大阪駅直結。">
+<meta name="description" content="KITTE大阪 B1Fの地中海オールデイダイニング。サラダ、タパス、グリル、そして約10種のアブサン。ヴィーガンから肉好きまで。JR大阪駅直結。団体宴会・貸切は最大100名、2時間飲み放題付きコース¥5,500〜。">
 <meta name="theme-color" content="#1F2D42">
+<link rel="canonical" href="https://absinthe-jp.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"absinthe org. Salad & Grill","alternateName":"アブサン オーグ","url":"https://absinthe-jp.com/","image":"https://absinthe-jp.com/img/interior-lamps.jpg","telephone":"+81-6-6676-8442","servesCuisine":["Mediterranean","Vegan"],"priceRange":"¥1,200〜¥5,500","acceptsReservations":"https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=27142742","menu":"https://absinthe-jp.com/#menu","address":{"@type":"PostalAddress","streetAddress":"梅田3-2-2 KITTE大阪 B1F","addressLocality":"大阪市北区","addressRegion":"大阪府","postalCode":"530-0001","addressCountry":"JP"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/absinthe_org/"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -76,6 +80,8 @@ img{display:block;max-width:100%}
 .btn:hover{background:#fff;color:var(--char);border-color:#fff}
 .btn.amber{background:var(--amber);border-color:var(--amber);color:var(--char)}
 .btn.amber:hover{background:var(--amber-lt);border-color:var(--amber-lt)}
+.btn.dark{border-color:var(--navy);color:var(--navy)}
+.btn.dark:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .facts{border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px}
 .facts div{padding:18px 22px;border-left:1px solid rgba(255,255,255,.18)}
 .facts div:first-child{border-left:0;padding-left:0}
@@ -142,6 +148,19 @@ h2 .jp{display:block;font-size:15px;font-weight:500;letter-spacing:.06em;color:v
 .tabs button:hover{border-color:var(--navy)}
 .tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .panel[hidden]{display:none}
+.feat.duo{grid-template-columns:1fr 1fr}
+.feat.duo figure{aspect-ratio:3/2}
+@media(max-width:860px){.feat.duo{grid-template-columns:1fr}}
+.party{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center}
+.party p{color:var(--soft);font-size:16px;line-height:2}
+.party-facts{list-style:none;padding:0;margin:26px 0 30px;border-top:1px solid var(--line)}
+.party-facts li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.party-facts b{display:inline-block;min-width:9em;font-weight:600}
+.party-pics{display:grid;gap:16px}
+.party-pics figure{aspect-ratio:3/2;overflow:hidden}
+.party-pics img{width:100%;height:100%;object-fit:cover}
+.party .en{font-size:14px;color:var(--soft);margin-top:22px;line-height:1.8}
+@media(max-width:860px){.party{grid-template-columns:1fr;gap:36px}}
 .xmas-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 18px}
 .xmas-photos figure{aspect-ratio:3/2;overflow:hidden}
 .xmas-photos img{width:100%;height:100%;object-fit:cover}
@@ -421,6 +440,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
       <a href="#christmas">Christmas</a>
       <a href="#concept">Concept</a>
       <a href="#menu">Menu</a>
+      <a href="#party">Party</a>
       <a href="#absinthe">Absinthe</a>
       <a href="#access">Access</a>
       <a class="book" href="#reserve">予約 / Reserve</a>
@@ -434,6 +454,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
     <a href="#christmas">Christmas <small>クリスマス</small></a>
     <a href="#concept">Concept <small>コンセプト</small></a>
     <a href="#menu">Menu <small>メニュー</small></a>
+    <a href="#party">Party <small>団体宴会 · 貸切</small></a>
     <a href="#absinthe">Absinthe <small>アブサン</small></a>
     <a href="#access">Access <small>アクセス</small></a>
     <a href="#reserve">Reserve <small>ご予約</small></a>
@@ -506,6 +527,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
           <p style="margin-top:28px">サラダ、タパス、魚のグリル、ステーキ。素材の味をそのまま活かすシンプルな調理で、地中海の食卓を梅田の地下に。</p>
           <p>食の好みや考え方がちがう仲間とも、同じテーブルで同じ時間を楽しめるように。ヴィーガンメニュー、アレルギー表示、英語メニューもご用意しています。</p>
           <p>朝のコーヒーから、ランチ、仕事帰りの一杯、100名までのパーティーまで。テイクアウトとデリバリーも承っています。</p>
+          <p lang="en">absinthe org. Salad &amp; Grill is a Mediterranean all-day restaurant in KITTE Osaka B1F, directly connected to JR Osaka Station. Salads, tapas and grilled dishes, about ten absinthes, vegan options and an English menu.</p>
         </div>
         <div class="mosaic rise">
           <figure><img src="img/table-spread.jpg" alt="グリル料理とワインが並ぶテーブル" loading="lazy"></figure>
@@ -516,11 +538,11 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
 
       <div class="pillars">
         <article class="pillar rise">
-          <figure><img src="img/tapas-spread.jpg" alt="色とりどりのタパス" loading="lazy"></figure>
+          <figure><img src="img/tapas-table.jpg" alt="ホムスやタパスが並ぶテーブル" loading="lazy"></figure>
           <div><p class="n">01</p><h3>Salad &amp; Tapas</h3><p>ホムス、ファラフェル、カルパッチョ、手作りピクルス。ワイン片手につまむ小皿たち。</p></div>
         </article>
         <article class="pillar rise">
-          <figure><img src="img/steak.jpg" alt="グリルしたステーキ" loading="lazy"></figure>
+          <figure><img src="img/grill-chicken.jpg" alt="グリルチキンとグリル野菜" loading="lazy"></figure>
           <div><p class="n">02</p><h3>Grill</h3><p>メイン料理はすべて鉄板とグリルで。高温で一気に焼き上げ、うまみを閉じ込めます。</p></div>
         </article>
         <article class="pillar rise">
@@ -549,10 +571,12 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
           <h2>Tonight's <b>table.</b><span class="jp">価格はすべて税込です。</span></h2>
         </div>
         <div class="tabs rise" role="tablist" aria-label="Menu">
-          <button role="tab" aria-selected="true" aria-controls="p-dinner" id="t-dinner">Dinner &amp; Bar</button>
-          <button role="tab" aria-selected="false" aria-controls="p-lunch" id="t-lunch">Lunch &amp; Cafe</button>
+          <button role="tab" aria-selected="true" aria-controls="p-dinner" id="t-dinner">Dinner</button>
+          <button role="tab" aria-selected="false" aria-controls="p-course" id="t-course">Course &amp; Small Party</button>
+          <button role="tab" aria-selected="false" aria-controls="p-lunch" id="t-lunch">Lunch</button>
           <button role="tab" aria-selected="false" aria-controls="p-deli" id="t-deli">Salad &amp; Sandwich</button>
-          <button role="tab" aria-selected="false" aria-controls="p-drinks" id="t-drinks">Drinks</button>
+          <button role="tab" aria-selected="false" aria-controls="p-morning" id="t-morning">Morning</button>
+          <button role="tab" aria-selected="false" aria-controls="p-drinks" id="t-drinks">Wine &amp; Cocktails</button>
           <button role="tab" aria-selected="false" aria-controls="p-cafe" id="t-cafe">Café &amp; Dessert</button>
         </div>
       </div>
@@ -613,14 +637,47 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
         </div>
       </div>
 
+      <!-- Course -->
+      <div class="panel" role="tabpanel" id="p-course" aria-labelledby="t-course" hidden>
+        <div class="feat duo">
+          <figure><img src="img/course-chicken.jpg" alt="グリルチキンとタパスが並ぶチキンコース" loading="lazy"><figcaption>チキンコース<em>¥5,500</em></figcaption></figure>
+          <figure><img src="img/course-steak.jpg" alt="ステーキと串焼きが並ぶステーキコース" loading="lazy"><figcaption>ステーキコース<em></em></figcaption></figure>
+        </div>
+        <div class="cols">
+          <div class="group">
+            <h3>Course <small>2時間飲み放題付き</small></h3>
+            <div class="item"><b>チキンコース</b><em>¥5,500</em><span>サラダ、ホムス、タパスの盛り合わせから、メインのグリルチキンまで。</span></div>
+            <div class="item"><b>ステーキコース</b><em></em><span>サラダ、ホムス、タパスに、ステーキとシーフード串、チキンの串焼き。</span></div>
+            <p class="note">※ 写真はイメージです。コースはすべて取り分けスタイルです。</p>
+          </div>
+          <div class="group">
+            <h3>Small party <small>少人数から貸切まで</small></h3>
+            <p class="note" style="margin-top:0">歓送迎会、誕生日、女子会など少人数のパーティーから、20〜100名の団体宴会・貸切まで承ります。ヴィーガン・ベジタリアン対応、英語メニューあり。</p>
+            <p style="margin-top:18px"><a class="btn amber" href="#party">団体宴会 · 貸切について</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Morning -->
+      <div class="panel" role="tabpanel" id="p-morning" aria-labelledby="t-morning" hidden>
+        <figure class="banner"><img src="img/interior-tables.jpg" alt="朝の店内" loading="lazy"></figure>
+        <div class="cols">
+          <div class="group">
+            <h3>Morning <small>8:00 – 11:00</small></h3>
+            <p class="note" style="margin-top:0">KITTE大阪の開館とともにオープン。モーニングメニューは近日公開します。</p>
+            <p class="note">コーヒー・ティーは「Café &amp; Dessert」をご覧ください。</p>
+          </div>
+        </div>
+      </div>
+
       <!-- Lunch -->
       <div class="panel" role="tabpanel" id="p-lunch" aria-labelledby="t-lunch" hidden>
         <figure class="banner"><img src="img/table-lunch.jpg" alt="サラダとサンドイッチ、ワインが並ぶランチのテーブル" loading="lazy"></figure>
         <div class="feat">
           <figure><img src="img/lunch-chicken.jpg" alt="グリルチキンランチ" loading="lazy"><figcaption>グリルチキンランチ<em>¥1,500</em></figcaption></figure>
           <figure><img src="img/vegan-lunch.jpg" alt="ヴィーガンランチ" loading="lazy"><figcaption>ヴィーガンランチ<em>¥1,600</em></figcaption></figure>
-          <figure><img src="img/grill-fish.jpg" alt="グリルフィッシュ" loading="lazy"><figcaption>グリルフィッシュランチ<em>¥1,950</em></figcaption></figure>
-          <figure><img src="img/souvlaki.jpg" alt="ケバブ" loading="lazy"><figcaption>ビーフケバブランチ<em>¥1,900</em></figcaption></figure>
+          <figure><img src="img/lunch-fish.jpg" alt="グリルフィッシュランチ。サーモンのグリルにサラダ、ピタ、スープ" loading="lazy"><figcaption>グリルフィッシュランチ<em>¥1,950</em></figcaption></figure>
+          <figure><img src="img/lunch-kebab.jpg" alt="ヴィーガンケバブランチ。大豆肉のケバブにホムスとサラダ" loading="lazy"><figcaption>ヴィーガンケバブランチ<em>¥2,000</em></figcaption></figure>
         </div>
         <div class="cols">
           <div class="group">
@@ -746,7 +803,8 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
       <div class="panel" role="tabpanel" id="p-cafe" aria-labelledby="t-cafe" hidden>
         <div class="feat">
           <figure><img src="img/apple-pie.jpg" alt="アップルパイ" loading="lazy"><figcaption>アップルパイ<em>¥1,200</em></figcaption></figure>
-          <figure><img src="img/counter.jpg" alt="バーカウンター" loading="lazy"><figcaption>Café &amp; Bar<em></em></figcaption></figure>
+          <figure><img src="img/gateau-chocolat.jpg" alt="ガトーショコラ" loading="lazy"><figcaption>ガトーショコラ<em>¥1,300</em></figcaption></figure>
+          <figure><img src="img/catalana.jpg" alt="カタラーナ" loading="lazy"><figcaption>カタラーナ<em>¥1,000</em></figcaption></figure>
         </div>
         <div class="cols">
           <div class="group">
@@ -769,6 +827,37 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
             <div class="item"><b>カタラーナ</b><em>¥1,000</em></div>
             <p class="note">記念日のメッセージプレート ¥1,650 — 予約時にお知らせください。</p>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="party">
+    <div class="wrap">
+      <div class="party">
+        <div class="rise">
+          <p class="label">Party</p>
+          <h2>Groups of 20 <b>to 100.</b><span class="jp">大阪駅直結・梅田で20名〜100名の団体宴会・貸切パーティー</span></h2>
+          <p style="margin-top:28px">absinthe org. Salad &amp; Grill は、JR大阪駅直結のKITTE大阪地下1階にある地中海料理レストランです。会社宴会、忘年会、新年会、歓送迎会、結婚式二次会、海外ゲストを招いた企業イベントなど、さまざまな団体パーティーにご利用いただけます。</p>
+          <ul class="party-facts">
+            <li><b>着席</b>最大50名様</li>
+            <li><b>立食</b>最大100名様</li>
+            <li><b>コース</b>2時間飲み放題付き ¥5,500（税込）〜</li>
+            <li><b>貸切</b>店舗貸切可能</li>
+            <li><b>食事制限</b>ヴィーガン・ベジタリアンメニュー対応</li>
+            <li><b>English</b>英語メニューあり</li>
+            <li><b>アクセス</b>JR大阪駅直結</li>
+          </ul>
+          <p>20名、30名、40名、50名規模の団体宴会から、大人数の立食パーティーまでご相談ください。</p>
+          <div class="hero-row" style="margin-top:26px">
+            <a class="btn amber" href="tel:0666768442">お電話 06-6676-8442</a>
+            <a class="btn dark" href="https://yoyaku.tabelog.com/yoyaku/net_booking_form/index?rcd=27142742" target="_blank" rel="noopener">公式予約</a>
+          </div>
+          <p class="en" lang="en">Private parties and group dinners for 20 to 100 guests, directly connected to JR Osaka Station. Seated up to 50, standing up to 100. Course with 2-hour free-flow drinks from ¥5,500. Vegan and vegetarian options, English menu. Call 06-6676-8442.</p>
+        </div>
+        <div class="party-pics rise">
+          <figure><img src="img/course-chicken-top.jpg" alt="パーティーのコース料理が並ぶテーブル" loading="lazy"></figure>
+          <figure><img src="img/course-steak.jpg" alt="ステーキと串焼きのコース料理" loading="lazy"></figure>
         </div>
       </div>
     </div>
@@ -821,7 +910,7 @@ footer{background:var(--char);color:#fff;padding:60px 0 34px}
         <article class="scene rise"><figure><img src="img/interior-tables.jpg" alt="朝の店内" loading="lazy"></figure><div><p class="t">Morning</p><h3>朝のカフェ</h3><p>KITTE大阪の開館とともにオープン。出勤前のコーヒーとチャイに。</p></div></article>
         <article class="scene rise"><figure><img src="img/vegan-lunch.jpg" alt="ランチプレート" loading="lazy"></figure><div><p class="t">Lunch &amp; Cafe</p><h3>ランチ &amp; テイクアウト</h3><p>グリルプレートにファラフェルサラダ、サンドイッチ、ランチBOX。Uber Eatsでも。</p></div></article>
         <article class="scene rise"><figure><img src="img/interior-bar.jpg" alt="夜のバーカウンター" loading="lazy"></figure><div><p class="t">Dinner &amp; Bar</p><h3>カウンターで一杯</h3><p>ボトルが並ぶバーカウンターとテラス席。おひとりさまも、デートも、記念日も。</p></div></article>
-        <article class="scene rise"><figure><img src="img/table-spread.jpg" alt="パーティー料理" loading="lazy"></figure><div><p class="t">Party</p><h3>貸切 · 宴会</h3><p>着席なら横並び26名まで、立食なら最大100名。コースと飲み放題でご相談ください。</p></div></article>
+        <article class="scene rise"><figure><img src="img/course-chicken-top.jpg" alt="パーティー料理" loading="lazy"></figure><div><p class="t">Party</p><h3>貸切 · 宴会</h3><p>着席最大50名、立食最大100名。2時間飲み放題付きコース ¥5,500〜。</p></div></article>
       </div>
       <p class="swipe">Swipe</p>
     </div>
